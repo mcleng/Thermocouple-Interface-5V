@@ -1,14 +1,20 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
+  <img alt="McLaughlin Engineering" src="images/logo-light.svg" width="320">
+</picture>
+
+> **Archived.** This project is no longer maintained or sold. The files stay here for reference. See [mclaughlin.engineering](https://mclaughlin.engineering) for current work.
+
 Thermocouple Interface | 5V
 ===========================
 
 This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.
 
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by-sa/3.0/88x31.png" /></a>
 	
-Designed By:
+Designed by McLaughlin Engineering.
 
-*	Ryan McLaughlin <ryan@ryanjmclaughlin.com>
 
+![Board layout](Thermocouple-Interface-5V.png)
 
 Summary
 -------
@@ -24,9 +30,9 @@ Tutorial
 It is simple to get everything up and running.
 
 1.	Install a header or solder jumper wires to the pin connections
-2.	Connect a K-Type [Thermocouple](http://en.wikipedia.org/wiki/Thermocouple Thermocouple) to the PCB Thermocouple Connector use a Thermocouple Wire Connector if necessary
+2.	Connect a K-Type [Thermocouple](https://en.wikipedia.org/wiki/Thermocouple) to the PCB Thermocouple Connector use a Thermocouple Wire Connector if necessary
 3.	Wire the necessary connections to an Arduino or other micro controller, the bare minimum connections are +V, GND, SCK, SO, CS
-4.	If using an Arduino, load one of the samples from the MAX6675 Arduino Library and you should see temperature information in the serial console. With other micro controllers you can access the chip using a standard SPI interface. See MAX31855 data sheet for more details.
+4.	If using an Arduino, load one of the samples from the [MAX31855 Arduino Library](https://github.com/mcleng/MAX31855_Library) and you should see temperature information in the serial console. With other micro controllers you can access the chip using a standard SPI interface. See MAX31855 data sheet for more details.
 
 
 Board Specs
@@ -42,21 +48,14 @@ Board Specs
 Versions
 --------
 
-###v2.0
+### v2.0.1
+
+* Status LED no longer routes through the level shifter
+* PCB Production dates: 01-2012
+
+### v2.0
 
 Initial release of a 5V board with on-board level shifter. Other changes included:
 
 * Initial release under Eagle 6.1 on Github
 * PCB Production dates: 09-2011
-
-
-Purchase
---------
-
-[store.ryanjmclaughlin.com](http://store.ryanjmclaughlin.com). 
-
-
-TODO
-----
-
-*	Do not route LED through level shifter
